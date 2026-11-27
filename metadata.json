@@ -1,0 +1,6 @@
+{
+  "name": "Dark Reckoning",
+  "description": "A 2D open-world noir crime-thriller game for Android featuring custom face compositing, an explorable city, stealth takedowns, 100-takedown police escalation, courtroom and prison chapters, the Surat ending, and a developer cheat console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
